@@ -30,3 +30,6 @@ artifacts:
     - scripts/**/*
     - dist/**/*
   discard-paths: no
+
+
+
